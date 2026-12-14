@@ -35,19 +35,19 @@ candidates; it never adds a new class.
 
 ```mermaid
 flowchart LR
-    V[Input video] --> R[RGB clips<br/>3 × 16 frames<br/>112 × 112]
-    V --> P[32 sampled frames]
+    V["Input video"] --> R["RGB clips<br/>3 × 16 frames<br/>112 × 112"]
+    V --> P["32 sampled frames"]
 
-    R --> RGB[R(2+1)D-18<br/>Kinetics-400]
-    RGB --> RP[RGB probabilities<br/>101 classes]
+    R --> RGB["R(2+1)D-18<br/>Kinetics-400"]
+    RGB --> RP["RGB probabilities<br/>101 classes"]
 
-    P --> Y[YOLOv8n-pose<br/>17 keypoints]
-    Y --> PE[Pose encoder<br/>MLP + BiLSTM + attention]
-    PE --> PP[Pose probabilities<br/>101 classes]
+    P --> Y["YOLOv8n-pose<br/>17 keypoints"]
+    Y --> PE["Pose encoder<br/>MLP + BiLSTM + attention"]
+    PE --> PP["Pose probabilities<br/>101 classes"]
 
-    RP --> F[Late fusion<br/>0.9 RGB + 0.1 pose<br/>rerank RGB top-5]
+    RP --> F["Late fusion<br/>0.9 RGB + 0.1 pose<br/>rerank RGB top-5"]
     PP --> F
-    F --> OUT[Top-5 prediction]
+    F --> OUT["Top-5 prediction"]
 ```
 
 The RGB and pose branches are trained independently. There is no shared feature
@@ -63,13 +63,13 @@ If `c` is outside the pose model's top-5, its pose contribution is zero.
 
 ```mermaid
 flowchart TD
-    A[Upload video or image] --> B{Media type}
-    B -->|Video| C[3 evenly spaced 16-frame clips]
-    B -->|Image| D[Repeat one still into 16 frames]
-    C --> E[RGB + pose inference]
+    A["Upload video or image"] --> B{"Media type"}
+    B -->|Video| C["3 evenly spaced 16-frame clips"]
+    B -->|Image| D["Repeat one still into 16 frames"]
+    C --> E["RGB + pose inference"]
     D --> E
-    E --> F[90/10 late fusion]
-    F --> G[Top-5 + annotated media]
+    E --> F["90/10 late fusion"]
+    F --> G["Top-5 + annotated media"]
 ```
 
 Video mode follows the benchmark recipe. Image mode is an **exploratory
