@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-11-26 18:53:23",
+  "steps": {
+    "train fusion_concat split 1": "completed",
+    "train fusion_concat split 2": "completed",
+    "train fusion_concat split 3": "completed",
+    "lane:fusion_concat": "complete"
+  },
+  "lane": "fusion_concat",
+  "project": "/content/drive/MyDrive/JointRGB-Pose",
+  "log_file": "/content/drive/MyDrive/JointRGB-Pose/outputs/logs/lane_fusion_concat.log",
+  "current": "lane:fusion_concat",
+  "updated_at": "2026-11-27 08:18:54",
+  "finished_at": "2026-11-27 08:18:54"
+}

@@ -1,0 +1,286 @@
+nohup: ignoring input
+2026-11-26 17:37:00 Starting lane pose+rgb: project=/content/drive/MyDrive/JointRGB-Pose status=/content/drive/MyDrive/JointRGB-Pose/outputs/logs/lane_pose_rgb_status.json log=/content/drive/MyDrive/JointRGB-Pose/outputs/logs/lane_pose_rgb.log jobs=[('pose_baseline', 1), ('rgb_baseline', 1), ('pose_baseline', 2), ('rgb_baseline', 2), ('pose_baseline', 3), ('rgb_baseline', 3)]
+2026-11-26 17:37:00 train pose_baseline split 1: already completed (30 epochs); skipping
+2026-11-26 17:37:00 train rgb_baseline split 1: already completed (30 epochs); skipping
+2026-11-26 17:37:00 train pose_baseline split 2: starting (fresh, attempt 1/3)
+2026-11-26 17:37:00 $ /usr/bin/python3 -m training.train_pose --config /content/drive/MyDrive/JointRGB-Pose/config/config.colab.yaml --split 2 --epochs 30 --batch-size 8
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | ==============================================================================
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | Experiment 2 - Pose baseline | split 2
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | Device: cuda | AMP: True | classes: 101
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | Samples: {'train': 8468, 'validation': 1118, 'test': 3734} | cache health: {'samples': 9586, 'missing_frames': 0, 'missing_poses': 0}
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | Model parameters: total=3205861 trainable=3205861
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | Run directory: /content/drive/MyDrive/JointRGB-Pose/outputs/runs/pose_baseline/split_2
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | ==============================================================================
+2026-11-26 17:37:16 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 started | training batches: 1058
+2026-11-26 17:38:23 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 50/1058 (4.7%) | loss 4.6483 | lr 1.00e-04 | elapsed 1m 07s | ETA 22m 21s
+2026-11-26 17:39:25 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 100/1058 (9.5%) | loss 4.6245 | lr 1.00e-04 | elapsed 2m 09s | ETA 20m 32s
+2026-11-26 17:40:28 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 150/1058 (14.2%) | loss 4.6032 | lr 1.00e-04 | elapsed 3m 11s | ETA 19m 19s
+2026-11-26 17:41:27 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 200/1058 (18.9%) | loss 4.5652 | lr 1.00e-04 | elapsed 4m 10s | ETA 17m 54s
+2026-11-26 17:42:25 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 250/1058 (23.6%) | loss 4.5292 | lr 1.00e-04 | elapsed 5m 08s | ETA 16m 36s
+2026-11-26 17:43:30 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 300/1058 (28.4%) | loss 4.4964 | lr 1.00e-04 | elapsed 6m 14s | ETA 15m 44s
+2026-11-26 17:44:32 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 350/1058 (33.1%) | loss 4.4692 | lr 1.00e-04 | elapsed 7m 16s | ETA 14m 41s
+2026-11-26 17:45:38 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 400/1058 (37.8%) | loss 4.4334 | lr 1.00e-04 | elapsed 8m 22s | ETA 13m 45s
+2026-11-26 17:46:44 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 450/1058 (42.5%) | loss 4.4018 | lr 1.00e-04 | elapsed 9m 28s | ETA 12m 47s
+2026-11-26 17:47:53 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 500/1058 (47.3%) | loss 4.3748 | lr 1.00e-04 | elapsed 10m 36s | ETA 11m 50s
+2026-11-26 17:49:04 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 550/1058 (52.0%) | loss 4.3421 | lr 1.00e-04 | elapsed 11m 48s | ETA 10m 54s
+2026-11-26 17:50:05 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 600/1058 (56.7%) | loss 4.3166 | lr 1.00e-04 | elapsed 12m 49s | ETA 9m 47s
+2026-11-26 17:51:16 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 650/1058 (61.4%) | loss 4.2880 | lr 1.00e-04 | elapsed 14m 00s | ETA 8m 47s
+2026-11-26 17:52:14 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 700/1058 (66.2%) | loss 4.2551 | lr 1.00e-04 | elapsed 14m 58s | ETA 7m 39s
+2026-11-26 17:53:12 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 750/1058 (70.9%) | loss 4.2331 | lr 1.00e-04 | elapsed 15m 56s | ETA 6m 32s
+2026-11-26 17:54:27 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 800/1058 (75.6%) | loss 4.2135 | lr 1.00e-04 | elapsed 17m 10s | ETA 5m 32s
+2026-11-26 17:55:26 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 850/1058 (80.3%) | loss 4.1936 | lr 1.00e-04 | elapsed 18m 10s | ETA 4m 27s
+2026-11-26 17:56:24 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 900/1058 (85.1%) | loss 4.1745 | lr 1.00e-04 | elapsed 19m 08s | ETA 3m 22s
+2026-11-26 17:57:29 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 950/1058 (89.8%) | loss 4.1537 | lr 1.00e-04 | elapsed 20m 12s | ETA 2m 18s
+2026-11-26 17:58:34 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 1000/1058 (94.5%) | loss 4.1315 | lr 1.00e-04 | elapsed 21m 18s | ETA 1m 14s
+2026-11-26 17:59:32 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 1050/1058 (99.2%) | loss 4.1156 | lr 1.00e-04 | elapsed 22m 16s | ETA 10.2s
+2026-11-26 17:59:46 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 | batch 1058/1058 (100.0%) | loss 4.1137 | lr 1.00e-04 | elapsed 22m 29s | ETA 0.0s
+2026-11-26 17:59:46 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:03:29 | INFO     | train.pose_baseline.split_2 | Validation completed in 3m 43s
+2026-11-26 18:03:29 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:03:30 | INFO     | train.pose_baseline.split_2 | Epoch 1/30 completed in 26m 12s | train loss 4.1137 acc 0.0727 macroF1 0.0573 | val loss 3.7095 acc 0.1369 macroP 0.0776 macroR 0.1310 macroF1 0.0834 | progress 1/30 | avg epoch 26m 14s | estimated remaining 12h 40m 37s
+2026-11-26 18:03:30 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 started | training batches: 1058
+2026-11-26 18:03:45 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 50/1058 (4.7%) | loss 3.6984 | lr 9.97e-05 | elapsed 15.3s | ETA 5m 08s
+2026-11-26 18:03:59 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 100/1058 (9.5%) | loss 3.7145 | lr 9.97e-05 | elapsed 29.3s | ETA 4m 41s
+2026-11-26 18:04:13 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 150/1058 (14.2%) | loss 3.6585 | lr 9.97e-05 | elapsed 42.8s | ETA 4m 19s
+2026-11-26 18:04:27 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 200/1058 (18.9%) | loss 3.6490 | lr 9.97e-05 | elapsed 57.2s | ETA 4m 06s
+2026-11-26 18:04:41 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 250/1058 (23.6%) | loss 3.6437 | lr 9.97e-05 | elapsed 1m 11s | ETA 3m 49s
+2026-11-26 18:04:54 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 300/1058 (28.4%) | loss 3.6382 | lr 9.97e-05 | elapsed 1m 24s | ETA 3m 33s
+2026-11-26 18:05:10 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 350/1058 (33.1%) | loss 3.6420 | lr 9.97e-05 | elapsed 1m 40s | ETA 3m 22s
+2026-11-26 18:05:24 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 400/1058 (37.8%) | loss 3.6373 | lr 9.97e-05 | elapsed 1m 54s | ETA 3m 07s
+2026-11-26 18:05:37 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 450/1058 (42.5%) | loss 3.6229 | lr 9.97e-05 | elapsed 2m 07s | ETA 2m 51s
+2026-11-26 18:05:53 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 500/1058 (47.3%) | loss 3.6046 | lr 9.97e-05 | elapsed 2m 23s | ETA 2m 40s
+2026-11-26 18:06:07 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 550/1058 (52.0%) | loss 3.5980 | lr 9.97e-05 | elapsed 2m 37s | ETA 2m 25s
+2026-11-26 18:06:21 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 600/1058 (56.7%) | loss 3.5923 | lr 9.97e-05 | elapsed 2m 51s | ETA 2m 10s
+2026-11-26 18:06:37 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 650/1058 (61.4%) | loss 3.5851 | lr 9.97e-05 | elapsed 3m 07s | ETA 1m 57s
+2026-11-26 18:06:50 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 700/1058 (66.2%) | loss 3.5738 | lr 9.97e-05 | elapsed 3m 20s | ETA 1m 43s
+2026-11-26 18:07:03 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 750/1058 (70.9%) | loss 3.5692 | lr 9.97e-05 | elapsed 3m 33s | ETA 1m 28s
+2026-11-26 18:07:18 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 800/1058 (75.6%) | loss 3.5604 | lr 9.97e-05 | elapsed 3m 48s | ETA 1m 14s
+2026-11-26 18:07:32 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 850/1058 (80.3%) | loss 3.5511 | lr 9.97e-05 | elapsed 4m 02s | ETA 59.2s
+2026-11-26 18:07:45 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 900/1058 (85.1%) | loss 3.5424 | lr 9.97e-05 | elapsed 4m 15s | ETA 44.8s
+2026-11-26 18:08:00 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 950/1058 (89.8%) | loss 3.5360 | lr 9.97e-05 | elapsed 4m 30s | ETA 30.7s
+2026-11-26 18:08:13 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 1000/1058 (94.5%) | loss 3.5252 | lr 9.97e-05 | elapsed 4m 43s | ETA 16.4s
+2026-11-26 18:08:27 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 1050/1058 (99.2%) | loss 3.5195 | lr 9.97e-05 | elapsed 4m 57s | ETA 2.3s
+2026-11-26 18:08:29 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 | batch 1058/1058 (100.0%) | loss 3.5187 | lr 9.97e-05 | elapsed 4m 59s | ETA 0.0s
+2026-11-26 18:08:29 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:09:02 | INFO     | train.pose_baseline.split_2 | Validation completed in 32.5s
+2026-11-26 18:09:02 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:09:02 | INFO     | train.pose_baseline.split_2 | Epoch 2/30 completed in 5m 32s | train loss 3.5187 acc 0.1713 macroF1 0.1460 | val loss 3.4494 acc 0.1887 macroP 0.1819 macroR 0.1836 macroF1 0.1462 | progress 2/30 | avg epoch 15m 53s | estimated remaining 7h 24m 45s
+2026-11-26 18:09:02 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 started | training batches: 1058
+2026-11-26 18:09:20 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 50/1058 (4.7%) | loss 3.2938 | lr 9.89e-05 | elapsed 17.2s | ETA 5m 46s
+2026-11-26 18:09:33 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 100/1058 (9.5%) | loss 3.2641 | lr 9.89e-05 | elapsed 30.9s | ETA 4m 56s
+2026-11-26 18:09:47 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 150/1058 (14.2%) | loss 3.2788 | lr 9.89e-05 | elapsed 44.5s | ETA 4m 29s
+2026-11-26 18:10:02 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 200/1058 (18.9%) | loss 3.2572 | lr 9.89e-05 | elapsed 59.7s | ETA 4m 16s
+2026-11-26 18:10:16 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 250/1058 (23.6%) | loss 3.2558 | lr 9.89e-05 | elapsed 1m 13s | ETA 3m 57s
+2026-11-26 18:10:29 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 300/1058 (28.4%) | loss 3.2565 | lr 9.89e-05 | elapsed 1m 27s | ETA 3m 40s
+2026-11-26 18:10:44 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 350/1058 (33.1%) | loss 3.2597 | lr 9.89e-05 | elapsed 1m 42s | ETA 3m 26s
+2026-11-26 18:10:58 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 400/1058 (37.8%) | loss 3.2612 | lr 9.89e-05 | elapsed 1m 56s | ETA 3m 11s
+2026-11-26 18:11:12 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 450/1058 (42.5%) | loss 3.2464 | lr 9.89e-05 | elapsed 2m 10s | ETA 2m 55s
+2026-11-26 18:11:27 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 500/1058 (47.3%) | loss 3.2464 | lr 9.89e-05 | elapsed 2m 24s | ETA 2m 41s
+2026-11-26 18:11:40 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 550/1058 (52.0%) | loss 3.2505 | lr 9.89e-05 | elapsed 2m 38s | ETA 2m 26s
+2026-11-26 18:11:54 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 600/1058 (56.7%) | loss 3.2380 | lr 9.89e-05 | elapsed 2m 52s | ETA 2m 11s
+2026-11-26 18:12:09 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 650/1058 (61.4%) | loss 3.2252 | lr 9.89e-05 | elapsed 3m 06s | ETA 1m 57s
+2026-11-26 18:12:23 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 700/1058 (66.2%) | loss 3.2215 | lr 9.89e-05 | elapsed 3m 20s | ETA 1m 42s
+2026-11-26 18:12:36 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 750/1058 (70.9%) | loss 3.2148 | lr 9.89e-05 | elapsed 3m 34s | ETA 1m 28s
+2026-11-26 18:12:51 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 800/1058 (75.6%) | loss 3.2107 | lr 9.89e-05 | elapsed 3m 48s | ETA 1m 14s
+2026-11-26 18:13:04 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 850/1058 (80.3%) | loss 3.1992 | lr 9.89e-05 | elapsed 4m 02s | ETA 59.2s
+2026-11-26 18:13:18 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 900/1058 (85.1%) | loss 3.1942 | lr 9.89e-05 | elapsed 4m 16s | ETA 44.9s
+2026-11-26 18:13:32 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 950/1058 (89.8%) | loss 3.1880 | lr 9.89e-05 | elapsed 4m 30s | ETA 30.7s
+2026-11-26 18:13:46 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 1000/1058 (94.5%) | loss 3.1802 | lr 9.89e-05 | elapsed 4m 44s | ETA 16.4s
+2026-11-26 18:13:59 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 1050/1058 (99.2%) | loss 3.1714 | lr 9.89e-05 | elapsed 4m 57s | ETA 2.3s
+2026-11-26 18:14:01 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 | batch 1058/1058 (100.0%) | loss 3.1692 | lr 9.89e-05 | elapsed 4m 59s | ETA 0.0s
+2026-11-26 18:14:01 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:14:34 | INFO     | train.pose_baseline.split_2 | Validation completed in 32.1s
+2026-11-26 18:14:34 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:14:34 | INFO     | train.pose_baseline.split_2 | Epoch 3/30 completed in 5m 31s | train loss 3.1692 acc 0.2602 macroF1 0.2307 | val loss 3.2298 acc 0.2504 macroP 0.2332 macroR 0.2442 macroF1 0.2053 | progress 3/30 | avg epoch 12m 26s | estimated remaining 5h 35m 40s
+2026-11-26 18:14:34 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 started | training batches: 1058
+2026-11-26 18:14:51 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 50/1058 (4.7%) | loss 3.0345 | lr 9.76e-05 | elapsed 17.2s | ETA 5m 46s
+2026-11-26 18:15:04 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 100/1058 (9.5%) | loss 3.0660 | lr 9.76e-05 | elapsed 30.3s | ETA 4m 50s
+2026-11-26 18:15:19 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 150/1058 (14.2%) | loss 3.0554 | lr 9.76e-05 | elapsed 44.5s | ETA 4m 29s
+2026-11-26 18:15:32 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 200/1058 (18.9%) | loss 3.0454 | lr 9.76e-05 | elapsed 58.3s | ETA 4m 10s
+2026-11-26 18:15:46 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 250/1058 (23.6%) | loss 3.0178 | lr 9.76e-05 | elapsed 1m 12s | ETA 3m 52s
+2026-11-26 18:16:00 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 300/1058 (28.4%) | loss 3.0188 | lr 9.76e-05 | elapsed 1m 26s | ETA 3m 36s
+2026-11-26 18:16:14 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 350/1058 (33.1%) | loss 3.0064 | lr 9.76e-05 | elapsed 1m 40s | ETA 3m 22s
+2026-11-26 18:16:27 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 400/1058 (37.8%) | loss 2.9996 | lr 9.76e-05 | elapsed 1m 53s | ETA 3m 05s
+2026-11-26 18:16:41 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 450/1058 (42.5%) | loss 2.9894 | lr 9.76e-05 | elapsed 2m 07s | ETA 2m 51s
+2026-11-26 18:16:54 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 500/1058 (47.3%) | loss 2.9865 | lr 9.76e-05 | elapsed 2m 20s | ETA 2m 37s
+2026-11-26 18:17:08 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 550/1058 (52.0%) | loss 2.9793 | lr 9.76e-05 | elapsed 2m 34s | ETA 2m 22s
+2026-11-26 18:17:21 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 600/1058 (56.7%) | loss 2.9717 | lr 9.76e-05 | elapsed 2m 47s | ETA 2m 08s
+2026-11-26 18:17:35 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 650/1058 (61.4%) | loss 2.9567 | lr 9.76e-05 | elapsed 3m 01s | ETA 1m 54s
+2026-11-26 18:17:49 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 700/1058 (66.2%) | loss 2.9516 | lr 9.76e-05 | elapsed 3m 15s | ETA 1m 40s
+2026-11-26 18:18:02 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 750/1058 (70.9%) | loss 2.9437 | lr 9.76e-05 | elapsed 3m 28s | ETA 1m 26s
+2026-11-26 18:18:16 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 800/1058 (75.6%) | loss 2.9363 | lr 9.76e-05 | elapsed 3m 42s | ETA 1m 11s
+2026-11-26 18:18:29 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 850/1058 (80.3%) | loss 2.9309 | lr 9.76e-05 | elapsed 3m 55s | ETA 57.4s
+2026-11-26 18:18:43 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 900/1058 (85.1%) | loss 2.9269 | lr 9.76e-05 | elapsed 4m 09s | ETA 43.7s
+2026-11-26 18:18:56 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 950/1058 (89.8%) | loss 2.9227 | lr 9.76e-05 | elapsed 4m 22s | ETA 29.8s
+2026-11-26 18:19:10 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 1000/1058 (94.5%) | loss 2.9196 | lr 9.76e-05 | elapsed 4m 36s | ETA 16.0s
+2026-11-26 18:19:23 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 1050/1058 (99.2%) | loss 2.9127 | lr 9.76e-05 | elapsed 4m 49s | ETA 2.2s
+2026-11-26 18:19:25 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 | batch 1058/1058 (100.0%) | loss 2.9116 | lr 9.76e-05 | elapsed 4m 51s | ETA 0.0s
+2026-11-26 18:19:25 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:19:57 | INFO     | train.pose_baseline.split_2 | Validation completed in 31.5s
+2026-11-26 18:19:57 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:19:57 | INFO     | train.pose_baseline.split_2 | Epoch 4/30 completed in 5m 23s | train loss 2.9116 acc 0.3296 macroF1 0.3048 | val loss 3.0386 acc 0.3122 macroP 0.2961 macroR 0.3039 macroF1 0.2669 | progress 4/30 | avg epoch 10m 40s | estimated remaining 4h 37m 28s
+2026-11-26 18:19:57 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 started | training batches: 1058
+2026-11-26 18:20:14 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 50/1058 (4.7%) | loss 2.6668 | lr 9.57e-05 | elapsed 16.7s | ETA 5m 36s
+2026-11-26 18:20:27 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 100/1058 (9.5%) | loss 2.6845 | lr 9.57e-05 | elapsed 29.8s | ETA 4m 45s
+2026-11-26 18:20:41 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 150/1058 (14.2%) | loss 2.7077 | lr 9.57e-05 | elapsed 43.3s | ETA 4m 22s
+2026-11-26 18:20:55 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 200/1058 (18.9%) | loss 2.7154 | lr 9.57e-05 | elapsed 57.5s | ETA 4m 07s
+2026-11-26 18:21:08 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 250/1058 (23.6%) | loss 2.7207 | lr 9.57e-05 | elapsed 1m 11s | ETA 3m 48s
+2026-11-26 18:21:21 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 300/1058 (28.4%) | loss 2.7499 | lr 9.57e-05 | elapsed 1m 24s | ETA 3m 31s
+2026-11-26 18:21:36 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 350/1058 (33.1%) | loss 2.7361 | lr 9.57e-05 | elapsed 1m 38s | ETA 3m 19s
+2026-11-26 18:21:49 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 400/1058 (37.8%) | loss 2.7170 | lr 9.57e-05 | elapsed 1m 51s | ETA 3m 03s
+2026-11-26 18:22:02 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 450/1058 (42.5%) | loss 2.7188 | lr 9.57e-05 | elapsed 2m 05s | ETA 2m 48s
+2026-11-26 18:22:16 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 500/1058 (47.3%) | loss 2.7236 | lr 9.57e-05 | elapsed 2m 19s | ETA 2m 35s
+2026-11-26 18:22:30 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 550/1058 (52.0%) | loss 2.7215 | lr 9.57e-05 | elapsed 2m 32s | ETA 2m 20s
+2026-11-26 18:22:42 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 600/1058 (56.7%) | loss 2.7178 | lr 9.57e-05 | elapsed 2m 45s | ETA 2m 06s
+2026-11-26 18:22:57 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 650/1058 (61.4%) | loss 2.7170 | lr 9.57e-05 | elapsed 2m 59s | ETA 1m 53s
+2026-11-26 18:23:10 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 700/1058 (66.2%) | loss 2.7182 | lr 9.57e-05 | elapsed 3m 12s | ETA 1m 38s
+2026-11-26 18:23:23 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 750/1058 (70.9%) | loss 2.7083 | lr 9.57e-05 | elapsed 3m 25s | ETA 1m 24s
+2026-11-26 18:23:37 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 800/1058 (75.6%) | loss 2.7004 | lr 9.57e-05 | elapsed 3m 40s | ETA 1m 11s
+2026-11-26 18:23:51 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 850/1058 (80.3%) | loss 2.7046 | lr 9.57e-05 | elapsed 3m 53s | ETA 57.0s
+2026-11-26 18:24:04 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 900/1058 (85.1%) | loss 2.7035 | lr 9.57e-05 | elapsed 4m 06s | ETA 43.2s
+2026-11-26 18:24:18 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 950/1058 (89.8%) | loss 2.7081 | lr 9.57e-05 | elapsed 4m 20s | ETA 29.6s
+2026-11-26 18:24:31 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 1000/1058 (94.5%) | loss 2.7054 | lr 9.57e-05 | elapsed 4m 34s | ETA 15.9s
+2026-11-26 18:24:44 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 1050/1058 (99.2%) | loss 2.7077 | lr 9.57e-05 | elapsed 4m 46s | ETA 2.2s
+2026-11-26 18:24:46 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 | batch 1058/1058 (100.0%) | loss 2.7055 | lr 9.57e-05 | elapsed 4m 49s | ETA 0.0s
+2026-11-26 18:24:46 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:25:17 | INFO     | train.pose_baseline.split_2 | Validation completed in 31.4s
+2026-11-26 18:25:18 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:25:19 | INFO     | train.pose_baseline.split_2 | Epoch 5/30 completed in 5m 20s | train loss 2.7055 acc 0.3953 macroF1 0.3708 | val loss 2.9396 acc 0.3265 macroP 0.3096 macroR 0.3192 macroF1 0.2847 | progress 5/30 | avg epoch 9m 36s | estimated remaining 4h 00m 12s
+2026-11-26 18:25:19 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 started | training batches: 1058
+2026-11-26 18:25:36 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 50/1058 (4.7%) | loss 2.5313 | lr 9.34e-05 | elapsed 17.2s | ETA 5m 46s
+2026-11-26 18:25:49 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 100/1058 (9.5%) | loss 2.5258 | lr 9.34e-05 | elapsed 30.0s | ETA 4m 47s
+2026-11-26 18:26:02 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 150/1058 (14.2%) | loss 2.5382 | lr 9.34e-05 | elapsed 43.3s | ETA 4m 22s
+2026-11-26 18:26:16 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 200/1058 (18.9%) | loss 2.5347 | lr 9.34e-05 | elapsed 57.5s | ETA 4m 07s
+2026-11-26 18:26:29 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 250/1058 (23.6%) | loss 2.5404 | lr 9.34e-05 | elapsed 1m 10s | ETA 3m 47s
+2026-11-26 18:26:42 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 300/1058 (28.4%) | loss 2.5456 | lr 9.34e-05 | elapsed 1m 24s | ETA 3m 32s
+2026-11-26 18:26:57 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 350/1058 (33.1%) | loss 2.5388 | lr 9.34e-05 | elapsed 1m 38s | ETA 3m 19s
+2026-11-26 18:27:10 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 400/1058 (37.8%) | loss 2.5369 | lr 9.34e-05 | elapsed 1m 51s | ETA 3m 03s
+2026-11-26 18:27:23 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 450/1058 (42.5%) | loss 2.5467 | lr 9.34e-05 | elapsed 2m 04s | ETA 2m 48s
+2026-11-26 18:27:38 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 500/1058 (47.3%) | loss 2.5489 | lr 9.34e-05 | elapsed 2m 19s | ETA 2m 35s
+2026-11-26 18:27:51 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 550/1058 (52.0%) | loss 2.5504 | lr 9.34e-05 | elapsed 2m 32s | ETA 2m 21s
+2026-11-26 18:28:04 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 600/1058 (56.7%) | loss 2.5542 | lr 9.34e-05 | elapsed 2m 46s | ETA 2m 06s
+2026-11-26 18:28:18 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 650/1058 (61.4%) | loss 2.5516 | lr 9.34e-05 | elapsed 3m 00s | ETA 1m 53s
+2026-11-26 18:28:31 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 700/1058 (66.2%) | loss 2.5526 | lr 9.34e-05 | elapsed 3m 13s | ETA 1m 38s
+2026-11-26 18:28:45 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 750/1058 (70.9%) | loss 2.5518 | lr 9.34e-05 | elapsed 3m 26s | ETA 1m 25s
+2026-11-26 18:28:59 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 800/1058 (75.6%) | loss 2.5530 | lr 9.34e-05 | elapsed 3m 41s | ETA 1m 11s
+2026-11-26 18:29:13 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 850/1058 (80.3%) | loss 2.5491 | lr 9.34e-05 | elapsed 3m 54s | ETA 57.3s
+2026-11-26 18:29:26 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 900/1058 (85.1%) | loss 2.5442 | lr 9.34e-05 | elapsed 4m 07s | ETA 43.4s
+2026-11-26 18:29:40 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 950/1058 (89.8%) | loss 2.5456 | lr 9.34e-05 | elapsed 4m 22s | ETA 29.8s
+2026-11-26 18:29:53 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 1000/1058 (94.5%) | loss 2.5433 | lr 9.34e-05 | elapsed 4m 35s | ETA 15.9s
+2026-11-26 18:30:06 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 1050/1058 (99.2%) | loss 2.5408 | lr 9.34e-05 | elapsed 4m 48s | ETA 2.2s
+2026-11-26 18:30:09 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 | batch 1058/1058 (100.0%) | loss 2.5423 | lr 9.34e-05 | elapsed 4m 50s | ETA 0.0s
+2026-11-26 18:30:09 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:30:41 | INFO     | train.pose_baseline.split_2 | Validation completed in 32.7s
+2026-11-26 18:30:42 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:30:42 | INFO     | train.pose_baseline.split_2 | Epoch 6/30 completed in 5m 23s | train loss 2.5423 acc 0.4421 macroF1 0.4220 | val loss 2.8531 acc 0.3354 macroP 0.3399 macroR 0.3294 macroF1 0.3029 | progress 6/30 | avg epoch 8m 54s | estimated remaining 3h 33m 42s
+2026-11-26 18:30:42 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 started | training batches: 1058
+2026-11-26 18:30:58 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 50/1058 (4.7%) | loss 2.4656 | lr 9.05e-05 | elapsed 16.4s | ETA 5m 30s
+2026-11-26 18:31:12 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 100/1058 (9.5%) | loss 2.4657 | lr 9.05e-05 | elapsed 29.8s | ETA 4m 46s
+2026-11-26 18:31:25 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 150/1058 (14.2%) | loss 2.4599 | lr 9.05e-05 | elapsed 43.3s | ETA 4m 22s
+2026-11-26 18:31:39 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 200/1058 (18.9%) | loss 2.4578 | lr 9.05e-05 | elapsed 57.2s | ETA 4m 05s
+2026-11-26 18:31:53 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 250/1058 (23.6%) | loss 2.4509 | lr 9.05e-05 | elapsed 1m 11s | ETA 3m 49s
+2026-11-26 18:32:06 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 300/1058 (28.4%) | loss 2.4622 | lr 9.05e-05 | elapsed 1m 24s | ETA 3m 33s
+2026-11-26 18:32:20 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 350/1058 (33.1%) | loss 2.4539 | lr 9.05e-05 | elapsed 1m 38s | ETA 3m 18s
+2026-11-26 18:32:33 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 400/1058 (37.8%) | loss 2.4526 | lr 9.05e-05 | elapsed 1m 51s | ETA 3m 03s
+2026-11-26 18:32:46 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 450/1058 (42.5%) | loss 2.4383 | lr 9.05e-05 | elapsed 2m 04s | ETA 2m 48s
+2026-11-26 18:33:00 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 500/1058 (47.3%) | loss 2.4314 | lr 9.05e-05 | elapsed 2m 18s | ETA 2m 34s
+2026-11-26 18:33:13 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 550/1058 (52.0%) | loss 2.4252 | lr 9.05e-05 | elapsed 2m 32s | ETA 2m 20s
+2026-11-26 18:33:27 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 600/1058 (56.7%) | loss 2.4226 | lr 9.05e-05 | elapsed 2m 45s | ETA 2m 06s
+2026-11-26 18:33:41 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 650/1058 (61.4%) | loss 2.4143 | lr 9.05e-05 | elapsed 3m 00s | ETA 1m 53s
+2026-11-26 18:33:54 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 700/1058 (66.2%) | loss 2.4215 | lr 9.05e-05 | elapsed 3m 13s | ETA 1m 39s
+2026-11-26 18:34:07 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 750/1058 (70.9%) | loss 2.4178 | lr 9.05e-05 | elapsed 3m 26s | ETA 1m 24s
+2026-11-26 18:34:22 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 800/1058 (75.6%) | loss 2.4116 | lr 9.05e-05 | elapsed 3m 40s | ETA 1m 11s
+2026-11-26 18:34:35 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 850/1058 (80.3%) | loss 2.4151 | lr 9.05e-05 | elapsed 3m 53s | ETA 57.1s
+2026-11-26 18:34:48 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 900/1058 (85.1%) | loss 2.4108 | lr 9.05e-05 | elapsed 4m 06s | ETA 43.2s
+2026-11-26 18:35:03 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 950/1058 (89.8%) | loss 2.4122 | lr 9.05e-05 | elapsed 4m 21s | ETA 29.7s
+2026-11-26 18:35:15 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 1000/1058 (94.5%) | loss 2.4075 | lr 9.05e-05 | elapsed 4m 34s | ETA 15.9s
+2026-11-26 18:35:29 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 1050/1058 (99.2%) | loss 2.4035 | lr 9.05e-05 | elapsed 4m 47s | ETA 2.2s
+2026-11-26 18:35:31 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 | batch 1058/1058 (100.0%) | loss 2.4043 | lr 9.05e-05 | elapsed 4m 49s | ETA 0.0s
+2026-11-26 18:35:31 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:36:02 | INFO     | train.pose_baseline.split_2 | Validation completed in 31.5s
+2026-11-26 18:36:03 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:36:03 | INFO     | train.pose_baseline.split_2 | Epoch 7/30 completed in 5m 21s | train loss 2.4043 acc 0.4819 macroF1 0.4623 | val loss 2.8657 acc 0.3390 macroP 0.3495 macroR 0.3341 macroF1 0.3148 | progress 7/30 | avg epoch 8m 24s | estimated remaining 3h 13m 08s
+2026-11-26 18:36:03 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 started | training batches: 1058
+2026-11-26 18:36:19 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 50/1058 (4.7%) | loss 2.2826 | lr 8.73e-05 | elapsed 16.3s | ETA 5m 29s
+2026-11-26 18:36:33 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 100/1058 (9.5%) | loss 2.3273 | lr 8.73e-05 | elapsed 29.7s | ETA 4m 44s
+2026-11-26 18:36:46 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 150/1058 (14.2%) | loss 2.2938 | lr 8.73e-05 | elapsed 43.1s | ETA 4m 21s
+2026-11-26 18:37:01 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 200/1058 (18.9%) | loss 2.2738 | lr 8.73e-05 | elapsed 57.7s | ETA 4m 07s
+2026-11-26 18:37:14 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 250/1058 (23.6%) | loss 2.2939 | lr 8.73e-05 | elapsed 1m 11s | ETA 3m 49s
+2026-11-26 18:37:27 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 300/1058 (28.4%) | loss 2.3020 | lr 8.73e-05 | elapsed 1m 24s | ETA 3m 32s
+2026-11-26 18:37:41 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 350/1058 (33.1%) | loss 2.3061 | lr 8.73e-05 | elapsed 1m 38s | ETA 3m 17s
+2026-11-26 18:37:55 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 400/1058 (37.8%) | loss 2.3055 | lr 8.73e-05 | elapsed 1m 52s | ETA 3m 04s
+2026-11-26 18:38:08 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 450/1058 (42.5%) | loss 2.3051 | lr 8.73e-05 | elapsed 2m 05s | ETA 2m 48s
+2026-11-26 18:38:22 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 500/1058 (47.3%) | loss 2.2966 | lr 8.73e-05 | elapsed 2m 19s | ETA 2m 35s
+2026-11-26 18:38:36 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 550/1058 (52.0%) | loss 2.2805 | lr 8.73e-05 | elapsed 2m 33s | ETA 2m 21s
+2026-11-26 18:38:49 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 600/1058 (56.7%) | loss 2.2789 | lr 8.73e-05 | elapsed 2m 46s | ETA 2m 07s
+2026-11-26 18:39:04 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 650/1058 (61.4%) | loss 2.2833 | lr 8.73e-05 | elapsed 3m 01s | ETA 1m 53s
+2026-11-26 18:39:17 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 700/1058 (66.2%) | loss 2.2860 | lr 8.73e-05 | elapsed 3m 14s | ETA 1m 39s
+2026-11-26 18:39:30 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 750/1058 (70.9%) | loss 2.2802 | lr 8.73e-05 | elapsed 3m 27s | ETA 1m 25s
+2026-11-26 18:39:45 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 800/1058 (75.6%) | loss 2.2778 | lr 8.73e-05 | elapsed 3m 42s | ETA 1m 11s
+2026-11-26 18:39:58 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 850/1058 (80.3%) | loss 2.2819 | lr 8.73e-05 | elapsed 3m 55s | ETA 57.4s
+2026-11-26 18:40:11 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 900/1058 (85.1%) | loss 2.2771 | lr 8.73e-05 | elapsed 4m 08s | ETA 43.5s
+2026-11-26 18:40:24 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 950/1058 (89.8%) | loss 2.2764 | lr 8.73e-05 | elapsed 4m 21s | ETA 29.7s
+2026-11-26 18:40:38 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 1000/1058 (94.5%) | loss 2.2772 | lr 8.73e-05 | elapsed 4m 35s | ETA 15.9s
+2026-11-26 18:40:51 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 1050/1058 (99.2%) | loss 2.2727 | lr 8.73e-05 | elapsed 4m 48s | ETA 2.2s
+2026-11-26 18:40:53 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 | batch 1058/1058 (100.0%) | loss 2.2716 | lr 8.73e-05 | elapsed 4m 50s | ETA 0.0s
+2026-11-26 18:40:53 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:41:25 | INFO     | train.pose_baseline.split_2 | Validation completed in 31.4s
+2026-11-26 18:41:25 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:41:25 | INFO     | train.pose_baseline.split_2 | Epoch 8/30 completed in 5m 22s | train loss 2.2716 acc 0.5288 macroF1 0.5117 | val loss 2.8162 acc 0.3784 macroP 0.3958 macroR 0.3737 macroF1 0.3484 | progress 8/30 | avg epoch 8m 01s | estimated remaining 2h 56m 24s
+2026-11-26 18:41:25 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 started | training batches: 1058
+2026-11-26 18:41:42 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 50/1058 (4.7%) | loss 2.0628 | lr 8.36e-05 | elapsed 16.8s | ETA 5m 38s
+2026-11-26 18:41:55 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 100/1058 (9.5%) | loss 2.1411 | lr 8.36e-05 | elapsed 29.9s | ETA 4m 46s
+2026-11-26 18:42:08 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 150/1058 (14.2%) | loss 2.1430 | lr 8.36e-05 | elapsed 43.2s | ETA 4m 21s
+2026-11-26 18:42:22 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 200/1058 (18.9%) | loss 2.1521 | lr 8.36e-05 | elapsed 57.0s | ETA 4m 04s
+2026-11-26 18:42:35 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 250/1058 (23.6%) | loss 2.1544 | lr 8.36e-05 | elapsed 1m 10s | ETA 3m 47s
+2026-11-26 18:42:49 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 300/1058 (28.4%) | loss 2.1659 | lr 8.36e-05 | elapsed 1m 24s | ETA 3m 33s
+2026-11-26 18:43:02 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 350/1058 (33.1%) | loss 2.1604 | lr 8.36e-05 | elapsed 1m 37s | ETA 3m 17s
+2026-11-26 18:43:16 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 400/1058 (37.8%) | loss 2.1595 | lr 8.36e-05 | elapsed 1m 51s | ETA 3m 03s
+2026-11-26 18:43:29 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 450/1058 (42.5%) | loss 2.1464 | lr 8.36e-05 | elapsed 2m 04s | ETA 2m 48s
+2026-11-26 18:43:43 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 500/1058 (47.3%) | loss 2.1623 | lr 8.36e-05 | elapsed 2m 18s | ETA 2m 34s
+2026-11-26 18:43:56 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 550/1058 (52.0%) | loss 2.1556 | lr 8.36e-05 | elapsed 2m 31s | ETA 2m 20s
+2026-11-26 18:44:10 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 600/1058 (56.7%) | loss 2.1514 | lr 8.36e-05 | elapsed 2m 45s | ETA 2m 06s
+2026-11-26 18:44:24 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 650/1058 (61.4%) | loss 2.1510 | lr 8.36e-05 | elapsed 2m 59s | ETA 1m 52s
+2026-11-26 18:44:37 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 700/1058 (66.2%) | loss 2.1504 | lr 8.36e-05 | elapsed 3m 12s | ETA 1m 38s
+2026-11-26 18:44:52 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 750/1058 (70.9%) | loss 2.1548 | lr 8.36e-05 | elapsed 3m 27s | ETA 1m 25s
+2026-11-26 18:45:06 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 800/1058 (75.6%) | loss 2.1546 | lr 8.36e-05 | elapsed 3m 41s | ETA 1m 11s
+2026-11-26 18:45:19 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 850/1058 (80.3%) | loss 2.1509 | lr 8.36e-05 | elapsed 3m 54s | ETA 57.3s
+2026-11-26 18:45:33 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 900/1058 (85.1%) | loss 2.1498 | lr 8.36e-05 | elapsed 4m 08s | ETA 43.5s
+2026-11-26 18:45:47 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 950/1058 (89.8%) | loss 2.1440 | lr 8.36e-05 | elapsed 4m 22s | ETA 29.8s
+2026-11-26 18:46:01 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 1000/1058 (94.5%) | loss 2.1480 | lr 8.36e-05 | elapsed 4m 36s | ETA 16.0s
+2026-11-26 18:46:14 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 1050/1058 (99.2%) | loss 2.1457 | lr 8.36e-05 | elapsed 4m 49s | ETA 2.2s
+2026-11-26 18:46:16 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 | batch 1058/1058 (100.0%) | loss 2.1447 | lr 8.36e-05 | elapsed 4m 52s | ETA 0.0s
+2026-11-26 18:46:17 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:46:48 | INFO     | train.pose_baseline.split_2 | Validation completed in 31.3s
+2026-11-26 18:46:48 | INFO     | train.pose_baseline.split_2 | Epoch 9/30 completed in 5m 23s | train loss 2.1447 acc 0.5708 macroF1 0.5563 | val loss 2.8128 acc 0.3685 macroP 0.3629 macroR 0.3627 macroF1 0.3387 | progress 9/30 | avg epoch 7m 44s | estimated remaining 2h 42m 14s
+2026-11-26 18:46:48 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 started | training batches: 1058
+2026-11-26 18:47:04 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 50/1058 (4.7%) | loss 1.9953 | lr 7.96e-05 | elapsed 16.2s | ETA 5m 26s
+2026-11-26 18:47:18 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 100/1058 (9.5%) | loss 1.9774 | lr 7.96e-05 | elapsed 29.8s | ETA 4m 45s
+2026-11-26 18:47:31 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 150/1058 (14.2%) | loss 2.0198 | lr 7.96e-05 | elapsed 42.5s | ETA 4m 17s
+2026-11-26 18:47:45 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 200/1058 (18.9%) | loss 2.0565 | lr 7.96e-05 | elapsed 56.7s | ETA 4m 03s
+2026-11-26 18:47:58 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 250/1058 (23.6%) | loss 2.0325 | lr 7.96e-05 | elapsed 1m 10s | ETA 3m 46s
+2026-11-26 18:48:11 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 300/1058 (28.4%) | loss 2.0404 | lr 7.96e-05 | elapsed 1m 23s | ETA 3m 30s
+2026-11-26 18:48:26 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 350/1058 (33.1%) | loss 2.0510 | lr 7.96e-05 | elapsed 1m 38s | ETA 3m 17s
+2026-11-26 18:48:39 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 400/1058 (37.8%) | loss 2.0384 | lr 7.96e-05 | elapsed 1m 51s | ETA 3m 03s
+2026-11-26 18:48:52 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 450/1058 (42.5%) | loss 2.0408 | lr 7.96e-05 | elapsed 2m 04s | ETA 2m 47s
+2026-11-26 18:49:06 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 500/1058 (47.3%) | loss 2.0411 | lr 7.96e-05 | elapsed 2m 18s | ETA 2m 34s
+2026-11-26 18:49:19 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 550/1058 (52.0%) | loss 2.0346 | lr 7.96e-05 | elapsed 2m 31s | ETA 2m 20s
+2026-11-26 18:49:33 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 600/1058 (56.7%) | loss 2.0318 | lr 7.96e-05 | elapsed 2m 45s | ETA 2m 06s
+2026-11-26 18:49:47 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 650/1058 (61.4%) | loss 2.0358 | lr 7.96e-05 | elapsed 2m 59s | ETA 1m 52s
+2026-11-26 18:50:00 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 700/1058 (66.2%) | loss 2.0276 | lr 7.96e-05 | elapsed 3m 12s | ETA 1m 38s
+2026-11-26 18:50:14 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 750/1058 (70.9%) | loss 2.0336 | lr 7.96e-05 | elapsed 3m 26s | ETA 1m 24s
+2026-11-26 18:50:28 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 800/1058 (75.6%) | loss 2.0378 | lr 7.96e-05 | elapsed 3m 40s | ETA 1m 11s
+2026-11-26 18:50:41 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 850/1058 (80.3%) | loss 2.0342 | lr 7.96e-05 | elapsed 3m 53s | ETA 57.0s
+2026-11-26 18:50:54 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 900/1058 (85.1%) | loss 2.0355 | lr 7.96e-05 | elapsed 4m 06s | ETA 43.2s
+2026-11-26 18:51:09 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 950/1058 (89.8%) | loss 2.0360 | lr 7.96e-05 | elapsed 4m 21s | ETA 29.7s
+2026-11-26 18:51:22 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 1000/1058 (94.5%) | loss 2.0375 | lr 7.96e-05 | elapsed 4m 34s | ETA 15.9s
+2026-11-26 18:51:35 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 1050/1058 (99.2%) | loss 2.0382 | lr 7.96e-05 | elapsed 4m 47s | ETA 2.2s
+2026-11-26 18:51:38 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 | batch 1058/1058 (100.0%) | loss 2.0382 | lr 7.96e-05 | elapsed 4m 50s | ETA 0.0s
+2026-11-26 18:51:38 | INFO     | train.pose_baseline.split_2 | Validation started | batches: 140
+2026-11-26 18:52:09 | INFO     | train.pose_baseline.split_2 | Validation completed in 31.4s
+2026-11-26 18:52:09 | INFO     | train.pose_baseline.split_2 | Saved best checkpoint: /content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+2026-11-26 18:52:10 | INFO     | train.pose_baseline.split_2 | Epoch 10/30 completed in 5m 21s | train loss 2.0382 acc 0.6081 macroF1 0.5968 | val loss 2.7540 acc 0.4213 macroP 0.4194 macroR 0.4169 macroF1 0.3952 | progress 10/30 | avg epoch 7m 29s | estimated remaining 2h 29m 47s
+2026-11-26 18:52:10 | INFO     | train.pose_baseline.split_2 | Epoch 11/30 started | training batches: 1058
+2026-11-26 18:52:26 | INFO     | train.pose_baseline.split_2 | Epoch 11/30 | batch 50/1058 (4.7%) | loss 1.9284 | lr 7.52e-05 | elapsed 16.9s | ETA 5m 40s
+2026-11-26 18:52:41 | INFO     | train.pose_baseline.split_2 | Epoch 11/30 | batch 100/1058 (9.5%) | loss 1.8969 | lr 7.52e-05 | elapsed 31.0s | ETA 4m 57s
+2026-11-26 18:52:54 | INFO     | train.pose_baseline.split_2 | Epoch 11/30 | batch 150/1058 (14.2%) | loss 1.9220 | lr 7.52e-05 | elapsed 44.3s | ETA 4m 28s

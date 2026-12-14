@@ -1,0 +1,36 @@
+{
+  "checkpoint": {
+    "epoch": 3,
+    "path": "/content/drive/MyDrive/JointRGB-Pose/outputs/pilots/r2plus1d_18/split_1/best.pt",
+    "val_top1": 0.9236234458259325
+  },
+  "classes_in_test": 101,
+  "clip_len": 16,
+  "loss": 0.2898707964982731,
+  "mean_class_top1": 0.9177818081944406,
+  "membership": {
+    "classes": 101,
+    "counts": {
+      "test": 3783,
+      "testlist": 3783,
+      "train": 8411,
+      "trainlist": 9537,
+      "validation": 1126
+    },
+    "official_label_agreement": 1.0,
+    "ok": true,
+    "split": 1
+  },
+  "num_classes": 101,
+  "reused": false,
+  "run_dir": "/content/drive/MyDrive/JointRGB-Pose/outputs/pilots/r2plus1d_18/split_1",
+  "split": 1,
+  "status": "completed",
+  "target_fps": 15.0,
+  "test_manifest": "/content/drive/MyDrive/JointRGB-Pose/data/processed_32f_256/split_1/test.csv",
+  "top1": 0.9180544541369283,
+  "top5": 0.9918054454136929,
+  "transform": "R2Plus1D_18_Weights.KINETICS400_V1.transforms",
+  "val_clips": 3,
+  "videos": 3783
+}

@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python-headless
+ultralytics
+fastapi
+uvicorn[standard]
+python-multipart
+pyyaml
+pillow

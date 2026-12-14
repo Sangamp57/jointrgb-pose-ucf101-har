@@ -1,0 +1,45 @@
+{
+  "source": "03_Results/outputs/full_benchmark/rgb_pose_predictions.csv",
+  "test_videos": 11213,
+  "rgb_only_correct": 1,
+  "fusion_only_correct": 15,
+  "discordant_pairs": 16,
+  "pooled_accuracy_diff_pp": 0.1249,
+  "mcnemar_exact_two_sided_p": 0.000518798828125,
+  "paired_wald_95ci_pp": [
+    0.055,
+    0.1947
+  ],
+  "split_stratified_bootstrap_95ci_pp": [
+    0.0624,
+    0.1971
+  ],
+  "bootstrap_resamples": 10000,
+  "per_split": {
+    "1": {
+      "videos": 3783,
+      "rgb_correct": 3473,
+      "fusion_correct": 3475,
+      "rgb_only_correct": 1,
+      "fusion_only_correct": 3,
+      "accuracy_diff_pp": 0.0529
+    },
+    "2": {
+      "videos": 3734,
+      "rgb_correct": 3442,
+      "fusion_correct": 3449,
+      "rgb_only_correct": 0,
+      "fusion_only_correct": 7,
+      "accuracy_diff_pp": 0.1875
+    },
+    "3": {
+      "videos": 3696,
+      "rgb_correct": 3391,
+      "fusion_correct": 3396,
+      "rgb_only_correct": 0,
+      "fusion_only_correct": 5,
+      "accuracy_diff_pp": 0.1353
+    }
+  },
+  "note": "Paired video-level predictions; equal weight per split for the bootstrap. The +0.13 pp headline is the mean of per-split rounded values."
+}

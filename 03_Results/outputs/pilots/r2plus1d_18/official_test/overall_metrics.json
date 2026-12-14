@@ -1,0 +1,80 @@
+{
+  "gate": {
+    "min_top1": 0.7,
+    "passed": true,
+    "split": 1,
+    "top1": 0.9180544541369283
+  },
+  "mean": {
+    "loss": 0.28440960664481624,
+    "mean_class_top1": 0.9186248623804864,
+    "splits": 3,
+    "top1": 0.9191108292480332,
+    "top5": 0.9908936152261626
+  },
+  "recipe": {
+    "adapter": null,
+    "amp": true,
+    "batch_size": 8,
+    "clip_len": 16,
+    "flip_prob": 0.5,
+    "head_epochs": 2,
+    "label_column": "label",
+    "lr_backbone": 0.001,
+    "lr_head": 0.01,
+    "lr_upper_head": 0.001,
+    "max_train_videos": 0,
+    "max_val_videos": 0,
+    "path_column": "relative_path",
+    "pretrained": true,
+    "seed": 0,
+    "target_fps": 15.0,
+    "unfreeze_blocks": [
+      "layer4"
+    ],
+    "upper_epochs": 2,
+    "val_clips": 3,
+    "video_root": "/content/drive/MyDrive/UCF101/extracted/UCF-101",
+    "weight_decay": 0.0001
+  },
+  "recipe_source": "/content/drive/MyDrive/JointRGB-Pose/outputs/pilots/r2plus1d_18/split_1",
+  "splits": {
+    "1": {
+      "best_epoch": 3,
+      "eval_dir": "/content/drive/MyDrive/JointRGB-Pose/outputs/pilots/r2plus1d_18/official_test/split_1",
+      "evaluation": "evaluated",
+      "loss": 0.2898707964982731,
+      "mean_class_top1": 0.9177818081944406,
+      "top1": 0.9180544541369283,
+      "top5": 0.9918054454136929,
+      "training": "reused",
+      "val_top1": 0.9236234458259325,
+      "videos": 3783
+    },
+    "2": {
+      "best_epoch": 4,
+      "eval_dir": "/content/drive/MyDrive/JointRGB-Pose/outputs/pilots/r2plus1d_18/official_test/split_2",
+      "evaluation": "evaluated",
+      "loss": 0.2516648830790254,
+      "mean_class_top1": 0.9211342523510875,
+      "top1": 0.9217996786288163,
+      "top5": 0.9916979110873059,
+      "training": "trained",
+      "val_top1": 0.9123434704830053,
+      "videos": 3734
+    },
+    "3": {
+      "best_epoch": 3,
+      "eval_dir": "/content/drive/MyDrive/JointRGB-Pose/outputs/pilots/r2plus1d_18/official_test/split_3",
+      "evaluation": "evaluated",
+      "loss": 0.31169314035715023,
+      "mean_class_top1": 0.916958526595931,
+      "top1": 0.917478354978355,
+      "top5": 0.9891774891774892,
+      "training": "trained",
+      "val_top1": 0.9173989455184535,
+      "videos": 3696
+    }
+  },
+  "status": "completed"
+}

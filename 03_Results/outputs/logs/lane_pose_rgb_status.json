@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-11-29 17:52:14",
+  "steps": {
+    "train pose_baseline split 1": "completed",
+    "train rgb_baseline split 1": "completed",
+    "train pose_baseline split 2": "completed",
+    "train rgb_baseline split 2": "completed",
+    "train pose_baseline split 3": "completed",
+    "train rgb_baseline split 3": "completed",
+    "lane:pose+rgb": "complete"
+  },
+  "lane": "pose+rgb",
+  "project": "/content/drive/MyDrive/JointRGB-Pose",
+  "log_file": "/content/drive/MyDrive/JointRGB-Pose/outputs/logs/lane_pose_rgb.log",
+  "current": "lane:pose+rgb",
+  "updated_at": "2026-11-29 17:52:20",
+  "finished_at": "2026-11-29 17:52:20"
+}

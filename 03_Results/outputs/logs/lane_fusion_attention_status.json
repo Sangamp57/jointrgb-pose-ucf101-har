@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-11-29 17:52:20",
+  "steps": {
+    "train fusion_attention split 1": "completed",
+    "train fusion_attention split 2": "completed",
+    "train fusion_attention split 3": "completed",
+    "lane:fusion_attention": "complete"
+  },
+  "lane": "fusion_attention",
+  "project": "/content/drive/MyDrive/JointRGB-Pose",
+  "log_file": "/content/drive/MyDrive/JointRGB-Pose/outputs/logs/lane_fusion_attention.log",
+  "current": "lane:fusion_attention",
+  "updated_at": "2026-11-29 17:52:23",
+  "finished_at": "2026-11-29 17:52:23"
+}

@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-11-26 14:33:45",
+  "steps": {
+    "train rgb_baseline split 1": "completed",
+    "train pose_baseline split 1": "running (attempt 1)"
+  },
+  "current": "train pose_baseline split 1",
+  "updated_at": "2026-11-26 14:33:46"
+}

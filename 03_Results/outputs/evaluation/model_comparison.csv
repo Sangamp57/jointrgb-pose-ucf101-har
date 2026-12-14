@@ -1,0 +1,17 @@
+experiment,split,mode,num_classes,samples,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,top5_accuracy,inference_ms_per_sample,checkpoint
+fusion_attention,1,fusion,101,3783,0.357388,0.347522,0.351972,0.33576,0.351092,0.357388,0.340628,0.657679,29.7068,/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_attention/split_1/best.pt
+fusion_attention,2,fusion,101,3734,0.382967,0.376641,0.378953,0.368279,0.38124,0.382967,0.372535,0.688002,27.9686,/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_attention/split_2/best.pt
+fusion_attention,3,fusion,101,3696,0.402597,0.394822,0.399468,0.389219,0.39942,0.402597,0.393142,0.710768,26.3469,/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_attention/split_3/best.pt
+fusion_concat,1,fusion,101,3783,0.468676,0.470727,0.470562,0.457994,0.473228,0.468676,0.458632,0.747291,29.7769,/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_concat/split_1/best.pt
+fusion_concat,2,fusion,101,3734,0.44992,0.45258,0.451029,0.440917,0.453085,0.44992,0.440743,0.714783,27.7549,/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_concat/split_2/best.pt
+fusion_concat,3,fusion,101,3696,0.478355,0.481188,0.477718,0.470236,0.486592,0.478355,0.473178,0.7454,26.2413,/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_concat/split_3/best.pt
+pose_baseline,1,pose,101,3783,0.431139,0.445267,0.429161,0.423701,0.447793,0.431139,0.42609,0.739625,29.1452,/content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_1/best.pt
+pose_baseline,2,pose,101,3734,0.453133,0.45598,0.453375,0.443687,0.456306,0.453133,0.443848,0.76647,27.8327,/content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt
+pose_baseline,3,pose,101,3696,0.440747,0.444297,0.43969,0.433035,0.446907,0.440747,0.434857,0.74026,27.4865,/content/drive/MyDrive/JointRGB-Pose/checkpoints/pose_baseline/split_3/best.pt
+rgb_baseline,1,rgb,101,3783,0.578641,0.603681,0.58013,0.575083,0.605069,0.578641,0.575159,0.804652,27.6034,/content/drive/MyDrive/JointRGB-Pose/checkpoints/rgb_baseline/split_1/best.pt
+rgb_baseline,2,rgb,101,3734,0.544724,0.548253,0.544825,0.531145,0.55317,0.544724,0.533832,0.768881,25.0638,/content/drive/MyDrive/JointRGB-Pose/checkpoints/rgb_baseline/split_2/best.pt
+rgb_baseline,3,rgb,101,3696,0.532738,0.554376,0.531136,0.523946,0.561146,0.532738,0.528148,0.761364,24.2945,/content/drive/MyDrive/JointRGB-Pose/checkpoints/rgb_baseline/split_3/best.pt
+fusion_attention,mean,fusion,101,11213,0.380984,0.372995,0.376798,0.364419,0.377251,0.380984,0.368768,0.685483,,
+fusion_concat,mean,fusion,101,11213,0.46565,0.468165,0.466436,0.456382,0.470968,0.46565,0.457518,0.735825,,
+pose_baseline,mean,pose,101,11213,0.441673,0.448515,0.440742,0.433474,0.450335,0.441673,0.434932,0.748785,,
+rgb_baseline,mean,rgb,101,11213,0.552034,0.56877,0.55203,0.543391,0.573128,0.552034,0.545713,0.778299,,

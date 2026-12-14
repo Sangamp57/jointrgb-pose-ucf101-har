@@ -1,0 +1,167 @@
+{
+  "splits": {
+    "1": {
+      "counts": {
+        "train": 8411,
+        "validation": 1126,
+        "test": 3783
+      },
+      "manifests": {
+        "train": "/content/jrpg_local/processed_32f_256/split_1/train.csv",
+        "validation": "/content/jrpg_local/processed_32f_256/split_1/validation.csv",
+        "test": "/content/jrpg_local/processed_32f_256/split_1/test.csv"
+      }
+    },
+    "2": {
+      "counts": {
+        "train": 8468,
+        "validation": 1118,
+        "test": 3734
+      },
+      "manifests": {
+        "train": "/content/jrpg_local/processed_32f_256/split_2/train.csv",
+        "validation": "/content/jrpg_local/processed_32f_256/split_2/validation.csv",
+        "test": "/content/jrpg_local/processed_32f_256/split_2/test.csv"
+      }
+    },
+    "3": {
+      "counts": {
+        "train": 8486,
+        "validation": 1138,
+        "test": 3696
+      },
+      "manifests": {
+        "train": "/content/jrpg_local/processed_32f_256/split_3/train.csv",
+        "validation": "/content/jrpg_local/processed_32f_256/split_3/validation.csv",
+        "test": "/content/jrpg_local/processed_32f_256/split_3/test.csv"
+      }
+    }
+  },
+  "dataset_index": "/content/jrpg_local/processed_32f_256/dataset_index.csv",
+  "cache_stats": {
+    "video_frame_caches": 13320,
+    "pose_caches": 13320
+  },
+  "unique_videos": 13320,
+  "created_at": "2026-11-25T21:57:13.835234+00:00",
+  "official_splits": [
+    1,
+    2,
+    3
+  ],
+  "classes": [
+    "ApplyEyeMakeup",
+    "ApplyLipstick",
+    "Archery",
+    "BabyCrawling",
+    "BalanceBeam",
+    "BandMarching",
+    "BaseballPitch",
+    "Basketball",
+    "BasketballDunk",
+    "BenchPress",
+    "Biking",
+    "Billiards",
+    "BlowDryHair",
+    "BlowingCandles",
+    "BodyWeightSquats",
+    "Bowling",
+    "BoxingPunchingBag",
+    "BoxingSpeedBag",
+    "BreastStroke",
+    "BrushingTeeth",
+    "CleanAndJerk",
+    "CliffDiving",
+    "CricketBowling",
+    "CricketShot",
+    "CuttingInKitchen",
+    "Diving",
+    "Drumming",
+    "Fencing",
+    "FieldHockeyPenalty",
+    "FloorGymnastics",
+    "FrisbeeCatch",
+    "FrontCrawl",
+    "GolfSwing",
+    "Haircut",
+    "Hammering",
+    "HammerThrow",
+    "HandstandPushups",
+    "HandstandWalking",
+    "HeadMassage",
+    "HighJump",
+    "HorseRace",
+    "HorseRiding",
+    "HulaHoop",
+    "IceDancing",
+    "JavelinThrow",
+    "JugglingBalls",
+    "JumpingJack",
+    "JumpRope",
+    "Kayaking",
+    "Knitting",
+    "LongJump",
+    "Lunges",
+    "MilitaryParade",
+    "Mixing",
+    "MoppingFloor",
+    "Nunchucks",
+    "ParallelBars",
+    "PizzaTossing",
+    "PlayingCello",
+    "PlayingDaf",
+    "PlayingDhol",
+    "PlayingFlute",
+    "PlayingGuitar",
+    "PlayingPiano",
+    "PlayingSitar",
+    "PlayingTabla",
+    "PlayingViolin",
+    "PoleVault",
+    "PommelHorse",
+    "PullUps",
+    "Punch",
+    "PushUps",
+    "Rafting",
+    "RockClimbingIndoor",
+    "RopeClimbing",
+    "Rowing",
+    "SalsaSpin",
+    "ShavingBeard",
+    "Shotput",
+    "SkateBoarding",
+    "Skiing",
+    "Skijet",
+    "SkyDiving",
+    "SoccerJuggling",
+    "SoccerPenalty",
+    "StillRings",
+    "SumoWrestling",
+    "Surfing",
+    "Swing",
+    "TableTennisShot",
+    "TaiChi",
+    "TennisSwing",
+    "ThrowDiscus",
+    "TrampolineJumping",
+    "Typing",
+    "UnevenBars",
+    "VolleyballSpiking",
+    "WalkingWithDog",
+    "WallPushups",
+    "WritingOnBoard",
+    "YoYo"
+  ],
+  "num_classes": 101,
+  "stages": [
+    "manifest"
+  ],
+  "frame_results": {
+    "counts": {},
+    "failures": []
+  },
+  "pose_results": {
+    "counts": {},
+    "failures": []
+  }
+}

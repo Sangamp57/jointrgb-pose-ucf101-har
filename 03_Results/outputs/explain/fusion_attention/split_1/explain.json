@@ -1,0 +1,13 @@
+{
+  "gradcam": {
+    "video_id": "v_ApplyEyeMakeup_g01_c01",
+    "true_class": "ApplyEyeMakeup",
+    "predicted_class": "ApplyEyeMakeup",
+    "confidence": 0.8116211891174316,
+    "target_class": "ApplyEyeMakeup",
+    "split": 1,
+    "checkpoint": "/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_attention/split_1/best.pt",
+    "image": "/content/drive/MyDrive/JointRGB-Pose/outputs/explain/fusion_attention/split_1/gradcam/gradcam_v_ApplyEyeMakeup_g01_c01.png",
+    "method": "Grad-CAM on rgb_encoder.backbone.layer4[-1]"
+  }
+}

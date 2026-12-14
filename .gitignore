@@ -1,0 +1,29 @@
+# Large checkpoints are distributed separately (see 05_Models/README.md)
+05_Models/**/*.pt
+05_Models/**/*.pth
+05_Models/**/*.ckpt
+
+# Presentation files are not part of this repository
+08_Presentation/
+
+# Raw dataset and local processed data
+UCF-101/
+data/processed*/
+data/splits/
+
+# Python / notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local secrets and OS files
+.env
+.DS_Store
+Thumbs.db
+
+# Runtime scratch files
+outputs/tmp/
+*.tmp

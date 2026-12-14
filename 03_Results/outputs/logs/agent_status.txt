@@ -1,0 +1,5 @@
+PS2: 19402 15476 python3 outputs/logs/benchmark_driver.py
+  19407 2740108 /usr/bin/python3 -m training.train_rgb --config /content/drive/MyDrive/JointRGB-Pose/config/config.colab.yaml --split 1 --epochs 30 --batch-size 2 --resume latest
+  19499 709212 /usr/bin/python3 -m training.train_rgb --config /content/drive/MyDrive/JointRGB-Pose/config/config.colab.yaml --split 1 --epochs 30 --batch-size 2 --resume latest
+  19500 660060 /usr/bin/python3 -m training.train_rgb --config /content/drive/MyDrive/JointRGB-Pose/config/config.colab.yaml --split 1 --epochs 30 --batch-size 2 --resume latest
+  23689  7640 python3 outputs/logs/benchmark_driver.py

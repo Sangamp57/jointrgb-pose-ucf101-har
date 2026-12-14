@@ -1,0 +1,122 @@
+[
+  {
+    "relative_path": "final_r2plus1d_18/split_1/best.pt",
+    "bytes": 125587775,
+    "sha256": "2e6cf2fbce2375c74d942c019d80d02645b931826bdee7b8b516685e12f3e8b2",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-006.zip",
+    "source_entry": "JointRGB-Pose/outputs/pilots/r2plus1d_18/split_1/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "final_r2plus1d_18/split_2/best.pt",
+    "bytes": 125587903,
+    "sha256": "95f53c1b488ef179fe96e5334ed174a7ba11ce49d3e1f6641a77628431cf72fa",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-004.zip",
+    "source_entry": "JointRGB-Pose/outputs/pilots/r2plus1d_18/split_2/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "final_r2plus1d_18/split_3/best.pt",
+    "bytes": 125587903,
+    "sha256": "bcf898c35fb6866628dafec2e1037877dd3191ea9ec809eadd80a496445b62be",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-004.zip",
+    "source_entry": "JointRGB-Pose/outputs/pilots/r2plus1d_18/split_3/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "fusion_attention/split_1/best.pt",
+    "bytes": 253330187,
+    "sha256": "f0e3b51527fcf256744a30cacb124461eeb0f1eee77343c8217d8021d112310c",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-007.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/fusion_attention/split_1/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "fusion_attention/split_2/best.pt",
+    "bytes": 253328971,
+    "sha256": "7d3011fa40a67f07fbd6a8ecd080d556557655382231e590a1477c239b46a9fd",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-002.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/fusion_attention/split_2/best.pt",
+    "sidecar": "fusion_attention\\split_2\\best.pt.json"
+  },
+  {
+    "relative_path": "fusion_attention/split_3/best.pt",
+    "bytes": 253330187,
+    "sha256": "ace690e250acda9e367f2eb9b4f119a6b431a9ecd98ebbaa9dcacac6d9af466b",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-007.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/fusion_attention/split_3/best.pt",
+    "sidecar": "fusion_attention\\split_3\\best.pt.json"
+  },
+  {
+    "relative_path": "fusion_concat/split_1/best.pt",
+    "bytes": 218615755,
+    "sha256": "834c7725e368c704dd309454c966ce123541bd4581fed3e9e30eba44cc078112",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-006.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/fusion_concat/split_1/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "fusion_concat/split_2/best.pt",
+    "bytes": 218614795,
+    "sha256": "9447edef2459cbaf1fe122a6fa8e33a93af367ec4f694110e3772bdc629b8408",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-002.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/fusion_concat/split_2/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "fusion_concat/split_3/best.pt",
+    "bytes": 218614539,
+    "sha256": "e79354610e75ab351706e53bf4ef21362149d8d9113ff27ca3c7f69ecd185fe6",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-005.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/fusion_concat/split_3/best.pt",
+    "sidecar": "fusion_concat\\split_3\\best.pt.json"
+  },
+  {
+    "relative_path": "pose_baseline/split_1/best.pt",
+    "bytes": 38529795,
+    "sha256": "0f5b25640e0e5b5f539b8fac17afaa9a2ea0a00370c66cf47410fb4e9fd3eb05",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-007.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/pose_baseline/split_1/best.pt",
+    "sidecar": "pose_baseline/split_1/best.pt.json"
+  },
+  {
+    "relative_path": "pose_baseline/split_2/best.pt",
+    "bytes": 38532291,
+    "sha256": "2d0f3712ba573a6ad88df3d9d569411506bad15cdd961fe8cd10a870db7a5c2e",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-002.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/pose_baseline/split_2/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "pose_baseline/split_3/best.pt",
+    "bytes": 38532483,
+    "sha256": "5e3647f95c3482d7099c90334e5e21dc68e95abadcec1f091e7a5be126eb077f",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-003.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/pose_baseline/split_3/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "rgb_baseline/split_1/best.pt",
+    "bytes": 177247395,
+    "sha256": "006213a1c4f856cb0ea036e9ab5dfbc54e8f7b7dc829d685e4cbf62c3b4c3f4c",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-005.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/rgb_baseline/split_1/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "rgb_baseline/split_2/best.pt",
+    "bytes": 177243619,
+    "sha256": "1c872d943a7bf994ef41ae689691bf1ddd5d00e2c53e60ddd50514f83051c02e",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-003.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/rgb_baseline/split_2/best.pt",
+    "sidecar": null
+  },
+  {
+    "relative_path": "rgb_baseline/split_3/best.pt",
+    "bytes": 177246371,
+    "sha256": "c1c142770f1d7eabb6d590b0f7761fd0c85977436ed20fcab9be3b3d45afc218",
+    "source_zip": "JointRGB-Pose-20261206T033430Z-1-001.zip",
+    "source_entry": "JointRGB-Pose/checkpoints/rgb_baseline/split_3/best.pt",
+    "sidecar": null
+  }
+]

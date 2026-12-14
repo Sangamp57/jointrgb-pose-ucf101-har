@@ -1,0 +1,59 @@
+{
+  "best_epoch": 3,
+  "best_val_top1": 0.9236234458259325,
+  "epochs_done": 4,
+  "global_step": 4208,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 1052,
+      "stage": "head",
+      "train_clip_acc": 0.7934847223873499,
+      "train_loss": 0.8948628815675923,
+      "val_clips_per_video": 3,
+      "val_loss": 0.5551221491704613,
+      "val_top1": 0.8641207815275311,
+      "val_top5": 0.9626998223801065,
+      "val_videos": 1126
+    },
+    {
+      "epoch": 2,
+      "global_step": 2104,
+      "stage": "head",
+      "train_clip_acc": 0.9426940910712163,
+      "train_loss": 0.2180271592173221,
+      "val_clips_per_video": 3,
+      "val_loss": 0.6559922643599793,
+      "val_top1": 0.8268206039076377,
+      "val_top5": 0.9724689165186501,
+      "val_videos": 1126
+    },
+    {
+      "epoch": 3,
+      "global_step": 3156,
+      "stage": "upper",
+      "train_clip_acc": 0.9520865533230294,
+      "train_loss": 0.192881776525952,
+      "val_clips_per_video": 3,
+      "val_loss": 0.30647002402311657,
+      "val_top1": 0.9236234458259325,
+      "val_top5": 0.9884547069271759,
+      "val_videos": 1126
+    },
+    {
+      "epoch": 4,
+      "global_step": 4208,
+      "stage": "upper",
+      "train_clip_acc": 0.9769349661158008,
+      "train_loss": 0.0922462513243806,
+      "val_clips_per_video": 3,
+      "val_loss": 0.3497523636765084,
+      "val_top1": 0.9156305506216696,
+      "val_top5": 0.9786856127886323,
+      "val_videos": 1126
+    }
+  ],
+  "output_dir": "/content/drive/.shortcut-targets-by-id/1hl1xSP9x38J5aN6UulHXHJ4m3LQVFIH6/JointRGB-Pose/outputs/pilots/r2plus1d_18/split_1",
+  "status": "completed",
+  "total_epochs": 4
+}

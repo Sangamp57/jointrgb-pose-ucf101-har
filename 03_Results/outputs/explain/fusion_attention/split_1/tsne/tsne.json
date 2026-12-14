@@ -1,0 +1,8 @@
+{
+  "split": 1,
+  "checkpoint": "/content/drive/MyDrive/JointRGB-Pose/checkpoints/fusion_attention/split_1/best.pt",
+  "mode": "fusion",
+  "samples": 3783,
+  "image": "/content/drive/MyDrive/JointRGB-Pose/outputs/explain/fusion_attention/split_1/tsne/tsne.png",
+  "csv": "/content/drive/MyDrive/JointRGB-Pose/outputs/explain/fusion_attention/split_1/tsne/tsne.csv"
+}

@@ -1,0 +1,22 @@
+﻿# Core deep learning. Install the CUDA build matching your system first if needed:
+# https://pytorch.org/get-started/locally/
+torch>=2.2
+torchvision>=0.17
+
+# Pose extraction
+ultralytics>=8.2
+opencv-python>=4.9
+
+# Data / science
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+PyYAML>=6.0
+tqdm>=4.66
+Pillow>=10.2
+certifi>=2024.2
+
+# Video decoding for the final pilot
+av>=12.0

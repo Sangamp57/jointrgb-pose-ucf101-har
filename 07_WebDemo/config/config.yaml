@@ -1,0 +1,121 @@
+﻿project:
+  name: JointRGB-Pose
+  version: 1.0.0
+  seed: 42
+  description: Multimodal UCF101 human activity recognition with RGB video and pose.
+paths:
+  ucf101_root: ../../UCF-101
+  data_root: data
+  splits_root: data/splits
+  processed_root: data/processed
+  checkpoints_root: checkpoints
+  outputs_root: outputs
+  runs_root: outputs/runs
+  evaluation_root: outputs/evaluation
+  exports_root: exports
+  logs_root: outputs/logs
+  database: outputs/history.db
+  classes_file: config/classes.json
+  temp_dir: outputs/tmp
+dataset:
+  name: UCF101
+  num_classes: 101
+  splits:
+  - 1
+  - 2
+  - 3
+  val_ratio: 0.1
+  val_strategy: group
+  official_splits_archive: https://www.crcv.ucf.edu/data/UCF101/UCF101TrainTestSplits-RecognitionTask.zip
+  split_files:
+    train: trainlist{split:02d}.txt
+    test: testlist{split:02d}.txt
+data:
+  num_frames: 32
+  image_size: 256
+  jpeg_quality: 90
+  subset_classes: []
+  max_videos_per_class: null
+  normalize_rgb: true
+  pose_input_dim: 3
+  num_keypoints: 17
+  allow_missing_pose: true
+  train_color_jitter: 0.15
+  train_horizontal_flip: 0.5
+  num_workers: 0
+preprocessing:
+  frame_format: jpeg
+  overwrite: false
+  yolo_batch_size: 16
+  progress: true
+pose:
+  model: yolov8n-pose.pt
+  device: auto
+  conf: 0.25
+  iou: 0.5
+  select: largest
+  min_keypoint_confidence: 0.0
+  normalize: true
+model:
+  rgb_backbone: resnet18
+  rgb_pretrained: true
+  freeze_rgb_backbone: false
+  rgb_feature_dim: 512
+  rgb_dropout: 0.2
+  pose_joint_hidden: 64
+  pose_frame_dim: 256
+  pose_dropout: 0.3
+  pose_joint_encoder_type: mlp
+  temporal_hidden: 256
+  temporal_layers: 2
+  temporal_dropout: 0.3
+  temporal_bidirectional: true
+  temporal_pooling: attention
+  fusion_strategy: attention
+  fusion_dim: 512
+  fusion_attention_heads: 4
+  fusion_dropout: 0.4
+  classifier_hidden: 256
+  classifier_dropout: 0.4
+training:
+  batch_size: 4
+  epochs: 20
+  lr: 0.0001
+  weight_decay: 0.0001
+  label_smoothing: 0.1
+  grad_clip: 1.0
+  scheduler: cosine
+  scheduler_patience: 2
+  scheduler_factor: 0.5
+  min_lr: 1.0e-06
+  amp: true
+  early_stopping_patience: 5
+  monitor: val_macro_f1
+  monitor_mode: max
+  num_workers: 2
+  pin_memory: true
+  persistent_workers: true
+  drop_last: true
+  log_interval: 10
+  save_latest: true
+  seed: 42
+  deterministic: false
+inference:
+  device: auto
+  window_size: 32
+  stride: 16
+  top_k: 5
+  confidence_threshold: 0.0
+  max_analysis_frames: 300
+  max_frame_width: 640
+  max_windows: 12
+  timeline_window_seconds: 2.0
+  timeline_stride_seconds: 1.0
+  annotation_conf: 0.25
+  default_model: null
+  output_dir: outputs/inference
+app:
+  title: JointRGB-Pose Human Activity Recognition System
+  max_upload_mb: 300
+  history_limit: 20
+  theme: dark

@@ -1,0 +1,15 @@
+﻿source,size_or_rows,contents,used_in
+03_Results/outputs/,219 files,extracted saved outputs,figures 02-10
+03_Results/outputs/full_benchmark/comparison.csv,24 rows,six models x three splits + mean,figure 02
+03_Results/outputs/full_benchmark/rgb_pose_predictions.csv,"11,213 rows",saved RGB/pose/fusion predictions,"figures 08, 09"
+03_Results/outputs/pilots/r2plus1d_18/split_*/summary.json,"3 summaries, 4 history rows each",final 4-epoch histories,figure 03
+03_Results/outputs/pilots/r2plus1d_18/split_*/train.log,3 logs,pretrained first/last timestamps,figure 05
+03_Results/outputs/runs/<model>/split_*/summary.json,12 summaries,total_time_s,figure 05
+03_Results/outputs/runs/<model>/split_*/training_history.csv,12 x 30 rows,original 30-epoch histories,figure 04
+03_Results/final_metrics/final_model_comparison.csv,24 rows,"final metrics, including means","figures 02, 06"
+03_Results/final_metrics/fusion_significance.json,"11,213 paired videos","paired McNemar and bootstrap fusion statistics","figures 06-08"
+03_Results/final_metrics/confusion_matrix_pretrained_rgb_pose_split_1.csv,101 x 101 counts,split-1 confusion matrix,figures 07a-07b
+03_Results/final_metrics/per_class_pretrained_rgb_pose_split_1.csv,101 rows,split-1 per-class precision/recall/F1,figure 07c
+03_Results/outputs/explain/fusion_attention/split_1/,Grad-CAM + t-SNE + JSON,"existing explainability, attention fusion",figure 10a
+05_Models/final_r2plus1d_18/split_1/best.pt,119.8 MB,final RGB checkpoint,"figures 09a-09d, 10b"
+UCF-101/<class>/<video>.avi,4 selected test videos,real frames for qualitative figures,figures 09a-09d
