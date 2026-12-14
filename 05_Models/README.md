@@ -5,11 +5,10 @@ files, duplicate copies and the original 8-part archive were removed after
 extraction.
 
 The `.pt` weight files are **not stored in Git** because the full set is about
-2.3 GB. They are distributed through the repository
-[Releases](https://github.com/Sangamp57/jointrgb-pose-ucf101-har/releases) page
-when published; otherwise use the original local `05_Models/` folder from the
-project package. This folder in Git contains the manifest, this README and the
-small JSON sidecars.
+2.3 GB. All 15 checkpoints are attached to the
+[`v1.0-models` release](https://github.com/Sangamp57/jointrgb-pose-ucf101-har/releases/tag/v1.0-models).
+This folder in Git contains the manifest, this README and the small JSON
+sidecars.
 
 ## Inventory
 
@@ -27,9 +26,23 @@ source entry, size and SHA-256 for every checkpoint. The pose split-1 sidecar
 
 ## Distribution
 
-When the release archive is available, unpack it into `05_Models/` so the
-checkpoint paths match `manifest.json`. If you have the original project folder,
-copy its `05_Models/` contents here instead. The website needs only:
+Release assets are named with double underscores, for example:
+
+```text
+final_r2plus1d_18__split_1__best.pt
+pose_baseline__split_1__best.pt
+pose_baseline__split_1__best.pt.json
+```
+
+Restore them as normal folder paths:
+
+```text
+05_Models/final_r2plus1d_18/split_1/best.pt
+05_Models/pose_baseline/split_1/best.pt
+05_Models/pose_baseline/split_1/best.pt.json
+```
+
+The website needs only:
 
 ```text
 final_r2plus1d_18/split_1/best.pt

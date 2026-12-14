@@ -91,11 +91,10 @@ single-frame check**, not the video benchmark.
 └── README.md
 ```
 
-The checkpoint files are **not stored in Git**. See
-[`05_Models/README.md`](05_Models/README.md) and the repository
-[Releases](https://github.com/Sangamp57/jointrgb-pose-ucf101-har/releases) page.
-If no checkpoint release is published yet, use the original local `05_Models/`
-folder from the project package.
+The checkpoint files are **not stored in Git**. All 15 are attached to the
+[`v1.0-models` release](https://github.com/Sangamp57/jointrgb-pose-ucf101-har/releases/tag/v1.0-models).
+Release assets use the pattern `<model>__split_N__best.pt`; restore them as
+`05_Models/<model>/split_N/best.pt`. The pose JSON sidecar is in the same release.
 
 ## What you need
 
@@ -116,9 +115,10 @@ folder from the project package.
 
 ### 1. Get the checkpoints
 
-Download the checkpoint archive from the Releases page when it is published, or
-use the original `05_Models/` folder from the project package. Place the weights
-at the repository root so these paths exist:
+Download the required assets from the
+[`v1.0-models` release](https://github.com/Sangamp57/jointrgb-pose-ucf101-har/releases/tag/v1.0-models)
+and restore the double-underscore names as normal folder paths. You need these
+three files for the demo:
 
 ```text
 05_Models/final_r2plus1d_18/split_1/best.pt
