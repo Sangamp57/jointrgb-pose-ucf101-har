@@ -94,6 +94,8 @@ single-frame check**, not the video benchmark.
 The checkpoint files are **not stored in Git**. See
 [`05_Models/README.md`](05_Models/README.md) and the repository
 [Releases](https://github.com/Sangamp57/jointrgb-pose-ucf101-har/releases) page.
+If no checkpoint release is published yet, use the original local `05_Models/`
+folder from the project package.
 
 ## What you need
 
@@ -114,7 +116,8 @@ The checkpoint files are **not stored in Git**. See
 
 ### 1. Get the checkpoints
 
-Download the checkpoint archive from the repository Releases page and place it
+Download the checkpoint archive from the Releases page when it is published, or
+use the original `05_Models/` folder from the project package. Place the weights
 at the repository root so these paths exist:
 
 ```text
